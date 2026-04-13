@@ -1,0 +1,14 @@
+@media (min-width: 500px) {
+  body {
+    padding-left:10%;
+    padding-right:10%;
+    padding-top:10%;
+    padding-bottom:0;
+    
+  }
+}
+@media (max-width: 500px) {
+  .section-2 {
+   flex-direction: column;
+  }
+}
